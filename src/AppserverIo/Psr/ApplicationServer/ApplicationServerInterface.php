@@ -172,7 +172,7 @@ interface ApplicationServerInterface
      *
      * @return void
      */
-    public function init(ConnectionInterface $conn = null, $runlevel = ApplicationServerInterface::FULL);
+    public function init(?ConnectionInterface $conn = null, $runlevel = ApplicationServerInterface::FULL);
 
     /**
      * Switch to the passed mode, which can either be 'dev', 'prod' or 'install'.
